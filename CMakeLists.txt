@@ -1,0 +1,4 @@
+add_executable(mazesolver_test_run mazetest.cpp)
+target_link_libraries(mazesolver_test_run mazesolver_lib)
+
+add_test(mazesolver_tester mazesolver_test_run)
